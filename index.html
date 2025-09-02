@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfólio - Reuel Pedroso da Rocha</title>
+  <style>
+    /* Reset e base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      color: #000;
+      line-height: 1.6;
+    }
+
+    /* Cabeçalho e navegação */
+    header {
+      background-color: #000;
+      color: #fff;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #c62828; /* vermelho escuro */
+    }
+
+    /* Seções principais */
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #c62828;
+    }
+
+    ul {
+      margin-left: 20px;
+      list-style-type: square;
+    }
+
+    /* Formulário */
+    form {
+      background-color: #f4f4f4;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #999;
+      border-radius: 4px;
+      font-size: 1em;
+    }
+
+    input[type="submit"] {
+      background-color: #c62828;
+      color: #fff;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #a00000;
+    }
+
+    /* Botão voltar ao topo */
+    .topo {
+      display: block;
+      text-align: right;
+      margin-top: 30px;
+    }
+
+    .topo a {
+      font-size: 0.9em;
+      color: #c62828;
+      text-decoration: none;
+    }
+
+    .topo a:hover {
+      text-decoration: underline;
+    }
+
+    /* Rodapé */
+    footer {
+      background-color: #000;
+      color: #fff;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header id="topo">
+    <h1>Reuel Pedroso da Rocha</h1>
+    <p>Desenvolvedor Web | Estudante de Tecnologia</p>
+    <nav>
+      <a href="#sobre">Sobre Mim</a>
+      <a href="#formacao">Formação</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Sobre Mim -->
+  <section id="sobre">
+    <h2>Sobre Mim</h2>
+    <p>Olá, tudo bem?!! Meu nome é Reuel Pedroso da Rocha. Estou entrando nesse mundo da tecnologia agora, primeiro site que criei!! Para ser realista, prefiro a parte do back-end e cibersegurança. Mas, gosto de aprender continuamente, resolver problemas com criatividade e construir projetos que possam vir a fazer a diferença. Nos momentos de lazer, curto ouvir música, jogar, assistir séries e filmes, praticar esportes como futsal, vôlei, entre outros.</p>
+    <div class="topo"><a href="#topo">↑ Voltar ao Topo</a></div>
+  </section>
+
+  <!-- Formação -->
+  <section id="formacao">
+    <h2>Formação e Idiomas</h2>
+    <p>Estou estudando Engenharia de Software pela Uninter e sigo evoluindo com cursos online sobre desenvolvimento web, front-end, back-end e UX/UI.</p>
+
+    <p>Idiomas:</p>
+    <ul>
+      <li>Português (nativo)</li>
+      <li>Inglês (básico)</li>
+      <li>Espanhol (básico)</li>
+    </ul>
+    <div class="topo"><a href="#topo">↑ Voltar ao Topo</a></div>
+  </section>
+
+  <!-- Portfólio -->
+  <section id="portfolio">
+    <h2>Portfólio</h2>
+    <p>
+      <a href="Trabalho_LPA_Modulo_B.docx" download>
+        📄 Trabalho em Python, construção de sistemas
+      </a>
+    </p>
+    <div class="topo"><a href="#topo">↑ Voltar ao Topo</a></div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato">
+    <h2>Contato</h2>
+    <form>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="reuelpedroso@gmail.com" required>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+
+      <input type="submit" value="Enviar">
+    </form>
+    <div class="topo"><a href="#topo">↑ Voltar ao Topo</a></div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>&copy; 2025 Reuel Pedroso da Rocha. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
